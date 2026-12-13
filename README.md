@@ -1,6 +1,6 @@
 # Delusional
 
-Give your agent a repo, a software pattern or a customer problem. Get 30 one-line challenges, wildest first. The skill generates ideas and leaves your code untouched.
+Give your agent a repo, a software pattern or a customer problem. Get 5 one-line challenges aimed at what most limits it, or ask for more. The skill generates ideas and leaves your code untouched.
 
 ```sh
 npx skills add christophacham/dellusional-skill -g
